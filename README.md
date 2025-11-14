@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Jigar 👋
 
-<!--
-**jrdesai/jrdesai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!  
+I build projects, contribute to open-source, and love exploring new technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td>
+      <!-- GitHub Stats Card -->
+      <img src="https://github-readme-stats.vercel.app/api?username=jrdesai&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" />
+    </td>
+    <td>
+      <!-- GitHub Streak Stats -->
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=jrdesai&theme=dark&hide_border=true" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+<!-- Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrdesai&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+
+---
+
+## 🔭 I’m currently working on
+- Building a **JSON toolkit web app**
+- Learning more about **system design & scalable architecture**
+
+## 🌱 I’m currently learning
+- Advanced **Python backend frameworks**  
+- **React + TypeScript** for frontend  
+- **Cloud deployment** & DevOps best practices
+
+## 📫 How to reach me
+- [LinkedIn](https://www.linkedin.com/in/jigar-r-desai/)
