@@ -1,7 +1,7 @@
 # Hi, I'm Jigar 👋
 
 Welcome to my GitHub profile!  
-I build projects, contribute to open-source, and love exploring new technologies.
+I build projects and love exploring new technologies.
 
 ---
 
